@@ -1,0 +1,242 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "password_hash": "scrypt:32768:8:1$FHXZWN2NfRIeiI6P$ec3b27e2f586563d87a83aade0da61aa15feee6ae2258d49f2690a4aab2fc03e3acf2a5ab3bd388945ef5d10d1fc45174a9c27942348df9b0f7273f4bb41c9cf",
+            "role": "Administrator"
+        },
+        {
+            "username": "engineer",
+            "password_hash": "password123",
+            "role": "Network Engineer"
+        },
+        {
+            "username": "alfonso",
+            "role": "OJT User",
+            "password_hash": "scrypt:32768:8:1$W9pOOiywR4PmGyCc$64defb24d715fa76287422e551a3e78dca0a28c70db53b49824b317df5f23752a298b96f6e3142c557ec2f8104381ae09683a634f136cfc406227d779ff24154"
+        },
+        {
+            "username": "jc",
+            "role": "OJT User",
+            "password_hash": "scrypt:32768:8:1$NGnhZmND8bX32YCa$863e36bc14a77983d3074b1aaa341b0b1168b3a14577e4e1b781e32ed5912b230bbd3894c7ca9f9dd443c2ea44611c073cc95827f55522bfa3c1906a2902c74e"
+        }
+    ],
+    "devices": [
+        {
+            "ip": "8.8.8.8",
+            "hostname": "Core Switch",
+            "status": "Online",
+            "last_checked": "02:04 PM"
+        },
+        {
+            "ip": "1.1.1.1",
+            "hostname": "Firewall",
+            "status": "Online",
+            "last_checked": "02:04 PM"
+        },
+        {
+            "ip": "10.87.40.3",
+            "hostname": "Edge Router",
+            "status": "Offline",
+            "last_checked": "02:04 PM"
+        },
+        {
+            "ip": "lkdahfkdasnfa",
+            "hostname": "HWHAWHWHA",
+            "status": "Offline",
+            "last_checked": "02:04 PM"
+        },
+        {
+            "ip": "hwahha",
+            "hostname": "Alfonso the pogi",
+            "status": "Offline",
+            "last_checked": "02:04 PM"
+        }
+    ],
+    "daily_checklists": {
+        "2026-06-17": {
+            "completed_by": "admin",
+            "submitted_at": "04:03 PM",
+            "tasks": {
+                "Internet": {
+                    "status": "Needs Attention",
+                    "remarks": "dsalfajdbf;ja;fb"
+                },
+                "Firewall": {
+                    "status": "Needs Attention",
+                    "remarks": "kfhaoidf;oqweboifqw"
+                },
+                "Switches": {
+                    "status": "Failed",
+                    "remarks": "ihfadsoifq;oewibf"
+                },
+                "Servers": {
+                    "status": "Failed",
+                    "remarks": "oiwahfobwqo;eibf"
+                },
+                "UPS": {
+                    "status": "Completed",
+                    "remarks": "aohwfpiuwq;oife"
+                },
+                "Wi-Fi": {
+                    "status": "Needs Attention",
+                    "remarks": ";ouweofibqwef"
+                },
+                "CCTV": {
+                    "status": "Completed",
+                    "remarks": "qljewb;ofwqbef"
+                },
+                "Backup": {
+                    "status": "Failed",
+                    "remarks": "qouewfpoqbewf"
+                },
+                "Security": {
+                    "status": "Completed",
+                    "remarks": "qlwiuefbwqf"
+                },
+                "Documentation": {
+                    "status": "Pending",
+                    "remarks": ""
+                }
+            }
+        },
+        "2026-06-22": {
+            "completed_by": "jc",
+            "submitted_at": "09:32 AM",
+            "tasks": {
+                "Internet": {
+                    "status": "Completed",
+                    "remarks": "working"
+                },
+                "Firewall": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Switches": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Servers": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "UPS": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Wi-Fi": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "CCTV": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Backup": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Security": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Documentation": {
+                    "status": "Pending",
+                    "remarks": ""
+                }
+            }
+        },
+        "2026-06-27": {
+            "completed_by": "engineer",
+            "submitted_at": "02:05 PM",
+            "tasks": {
+                "Internet": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Firewall": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Switches": {
+                    "status": "Needs Attention",
+                    "remarks": ""
+                },
+                "Servers": {
+                    "status": "Needs Attention",
+                    "remarks": ""
+                },
+                "UPS": {
+                    "status": "Completed",
+                    "remarks": ""
+                },
+                "Wi-Fi": {
+                    "status": "Completed",
+                    "remarks": ""
+                },
+                "CCTV": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Backup": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Security": {
+                    "status": "Pending",
+                    "remarks": ""
+                },
+                "Documentation": {
+                    "status": "Pending",
+                    "remarks": ""
+                }
+            }
+        }
+    },
+    "incidents": [
+        {
+            "id": "INC-2031",
+            "source": "Switches",
+            "details": "Checklist failure: ihfadsoifq;oewibf",
+            "timestamp": "2026-06-17 15:20"
+        },
+        {
+            "id": "INC-2031",
+            "source": "Backup",
+            "details": "Checklist failure: qouewfpoqbewf",
+            "timestamp": "2026-06-17 15:20"
+        },
+        {
+            "id": "INC-2359",
+            "source": "Servers",
+            "details": "Checklist failure: oiwahfobwqo;eibf",
+            "timestamp": "2026-06-17 15:23"
+        }
+    ],
+    "maintenance": [
+        {
+            "id": 1,
+            "device": "Firewall",
+            "activity": "Firmware Upgrade",
+            "date": "2026-07-01",
+            "assigned": "engineer",
+            "status": "Scheduled"
+        },
+        {
+            "id": 2,
+            "device": "Core Switch",
+            "activity": "Preventive Maintenance",
+            "date": "2026-07-05",
+            "assigned": "admin",
+            "status": "Pending"
+        },
+        {
+            "id": 3,
+            "device": "UPS",
+            "activity": "Battery Inspection",
+            "date": "2026-07-10",
+            "assigned": "jc",
+            "status": "Completed"
+        }
+    ]
+}
